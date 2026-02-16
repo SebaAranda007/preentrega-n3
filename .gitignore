@@ -1,0 +1,9 @@
+# Ignorar archivos temporales
+*.log
+*.tmp
+
+# Ignorar carpeta de dependencias
+node_modules/
+
+# Ignorar configuraciones locales
+.env
